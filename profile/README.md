@@ -5,7 +5,3 @@
   <br>
   <sup>Web ・ App ・ Automation</sup>  
 </div>
-<hr>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,next,nest,spring,aws"/>
-</p>
